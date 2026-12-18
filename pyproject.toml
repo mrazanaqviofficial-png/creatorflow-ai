@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "creatorflow-ai"
+version = "0.1.0"
+description = "A lightweight, open-source YouTube content planning toolkit."
+readme = "README.md"
+requires-python = ">=3.9"
+license = {file = "LICENSE"}
+authors = [{name = "CreatorFlow AI contributors"}]
+dependencies = []
+
+[project.scripts]
+creatorflow = "creatorflow.__main__:main"
+
+[tool.setuptools]
+packages = ["creatorflow"]
